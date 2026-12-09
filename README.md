@@ -78,7 +78,7 @@ ARA 326 — Análise Complexa
    e^(iπ) = -1   (erro 0.0e+0)
 
 2) O teorema dos resíduos: ∮ 1/z dz ao redor do círculo unitário = 2πi
-   ∮ 1/z dz = 0+6.2831853072i   (2πi = 6.283185307179586i)
+   ∮ 1/z dz = 6.2831853072i   (2πi = 6.283185307179586i)
 
 3) Função analítica em caminho fechado: ∮ e^z dz = 0
    ∮ e^z dz = 0
@@ -141,7 +141,7 @@ São 1, (−1 − i√3)/2 e (−1 + i√3)/2, encontradas pelo método de Duran
 
 ```bash
 bin/ara326 integral 1/z circulo
-# ∮ 1/z dz ao redor do círculo unitário (raio 1) = 0+6.2831853072i
+# ∮ 1/z dz ao redor do círculo unitário (raio 1) = 6.2831853072i
 ```
 
 É 2πi — e o erro é menor que 10⁻⁶. Já a integral de e^z no mesmo caminho dá zero: função analítica em caminho fechado não acumula nada (teorema de Cauchy).
