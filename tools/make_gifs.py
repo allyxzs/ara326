@@ -92,6 +92,7 @@ def main():
         gif_path, save_all=True, append_images=quadros[1:], duration=400, loop=0
     )
     print("demo.gif:", os.path.getsize(gif_path), "bytes")
+  
     # print.png: coloração de domínio de exp(z).
     zp = grade(-2, 2, -math.pi, math.pi, 820, 560)
     img = Image.fromarray(colorir(np.exp(zp)))
