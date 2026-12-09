@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="200" viewBox="0 0 200 200">
+  <rect width="200" height="200" rx="24" fill="#1f3a93"/>
+  <g stroke="#ffffff" stroke-width="1.5" opacity="0.7">
+    <line x1="100" y1="18" x2="100" y2="182"/>
+    <line x1="18" y1="100" x2="182" y2="100"/>
+    <circle cx="100" cy="100" r="62" fill="none"/>
+  </g>
+  <path d="M 100 100 L 162 100 A 62 62 0 0 1 100 162 A 62 62 0 0 1 38 100 A 62 62 0 0 1 100 38" fill="none" stroke="#f1c40f" stroke-width="4" stroke-linecap="round"/>
+  <path d="M 100 100 L 144 56 A 62 62 0 0 1 156 100" fill="none" stroke="#e67e22" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="100" cy="100" r="5" fill="#ffffff"/>
+  <circle cx="162" cy="100" r="5" fill="#c0392b"/>
+  <text x="168" y="96" font-family="sans-serif" font-size="13" font-weight="bold" fill="#ffffff">1</text>
+  <text x="104" y="52" font-family="sans-serif" font-size="13" font-weight="bold" fill="#ffffff">i</text>
+  <text x="100" y="196" font-family="sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#ffffff">ARA 326</text>
+</svg>
